@@ -1,3 +1,7 @@
+---
+description: "Specification of the a816 .o object file: header, sections, symbols and relocations used for separate compilation and linking."
+---
+
 # Object file format (`.o`)
 
 The `.o` file is the unit of separate compilation: one `.s` source

@@ -1,3 +1,7 @@
+---
+description: "Placing code and data in a816 with .alloc: fixed addresses, pools, cross-bank and aligned allocation, and reserved memory."
+---
+
 # Placement
 
 Every byte a816 emits, and every byte of memory it reserves, is placed

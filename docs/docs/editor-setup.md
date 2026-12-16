@@ -1,3 +1,7 @@
+---
+description: "Setting up a816-lsp-server in Neovim, VS Code, Helix and other editors for .s and .i 65c816 sources."
+---
+
 # Editor setup
 
 `a816-lsp-server` ships with the package and speaks LSP over stdio.

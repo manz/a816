@@ -1,3 +1,7 @@
+---
+description: "The a816 language server: diagnostics, go-to-definition, hover, completion, references and formatting for 65c816 assembly."
+---
+
 # Language Server
 
 `a816-lsp-server` implements the Language Server Protocol over stdio.

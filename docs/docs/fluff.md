@@ -1,3 +1,7 @@
+---
+description: "a816 check, format and fix: the linter, formatter and autofixer for 65c816 sources, built on the assembler's own parser."
+---
+
 # Fluff: lint, format, fix
 
 `a816 check`, `a816 format`, and `a816 fix` are the lint, format, and

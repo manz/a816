@@ -1,3 +1,7 @@
+---
+description: "How .import works in a816: module resolution, dependency order, symbol visibility and incremental rebuilds of changed modules."
+---
+
 # Modules
 
 `.import` brings symbols from another module into the current translation

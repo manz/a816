@@ -1,3 +1,7 @@
+---
+description: "Freespace pools in a816: declare free ROM, reclaim relocated code and let the assembler place routines deterministically."
+---
+
 # Freespace pools
 
 ROM hacks routinely relocate functions to free up space at their

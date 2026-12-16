@@ -1,3 +1,7 @@
+---
+description: "Write a first IPS patch for a SNES ROM with a816: install, project layout, and the build, lint and format loop."
+---
+
 # Your first patch
 
 Goal: write a tiny IPS patch that overwrites a few bytes in a SNES

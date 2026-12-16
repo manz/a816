@@ -1,3 +1,7 @@
+---
+description: "a816's GitHub Actions for ROM hack repositories: setup, ROM decryption, lint, build, sealing, PR artifacts, nightlies and releases."
+---
+
 # GitHub actions
 
 a816 ships the CI steps a ROM hack repository repeats: install, decrypt

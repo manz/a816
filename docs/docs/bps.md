@@ -1,3 +1,7 @@
+---
+description: "Building BPS patches with a816: why BPS over IPS for SNES ROM hacks, and sealing the patch with the patched ROM's CRC32."
+---
+
 # BPS patches
 
 BPS (byuu's beat format) is the patch format emulators and patchers
