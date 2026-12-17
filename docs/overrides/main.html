@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block extrahead %}
+{%- set home = page.is_homepage or not page.url -%}
+{%- set description = page.meta.description if page.meta and page.meta.description else config.site_description -%}
+{%- set title = config.site_name if home else page.title ~ " · " ~ config.site_name -%}
+{%- set modified = page.meta.git_revision_date_localized_raw_iso_date if page.meta else "" -%}
+{%- set created = page.meta.git_creation_date_localized_raw_iso_date if page.meta else "" -%}
+<meta property="og:site_name" content="{{ config.site_name }}">
+<meta property="og:type" content="{{ 'website' if home else 'article' }}">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ page.canonical_url }}">
+<meta property="og:image" content="{{ config.site_url }}assets/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="a816, 65c816 assembler for the Super Famicom">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@manzouille">
+<meta name="twitter:creator" content="@manzouille">
+{%- if not home and modified %}
+<meta property="article:modified_time" content="{{ modified }}">
+{%- endif %}
+{%- if not home and created %}
+<meta property="article:published_time" content="{{ created }}">
+{%- endif %}
+{%- if home %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"a816","description":{{ description | tojson }},"url":"{{ config.site_url }}","codeRepository":"https://github.com/manz/a816","programmingLanguage":["Python","65c816 assembly"],"runtimePlatform":"Python","license":"https://opensource.org/licenses/MIT","author":{"@type":"Person","name":"ManZ","url":"https://lab.ringum.net/about/","sameAs":["https://github.com/manz","https://x.com/manzouille"]}}</script>
+{%- else %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":{{ page.title | tojson }},"description":{{ description | tojson }},"url":"{{ page.canonical_url }}","inLanguage":"en"{% if created %},"datePublished":"{{ created }}"{% endif %}{% if modified %},"dateModified":"{{ modified }}"{% endif %},"image":"{{ config.site_url }}assets/card.png","author":{"@type":"Person","name":"ManZ","url":"https://lab.ringum.net/about/"},"isPartOf":{"@type":"WebSite","name":"a816","url":"{{ config.site_url }}"},"about":{"@type":"SoftwareSourceCode","name":"a816","codeRepository":"https://github.com/manz/a816"}}</script>
+{%- endif %}
+{% endblock %}
