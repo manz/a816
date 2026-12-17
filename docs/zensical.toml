@@ -2,7 +2,7 @@
 site_name = "a816"
 site_url = "https://a816.ringum.net/"
 site_description = "65c816 assembler for SNES / Super Famicom ROM hacking and patching."
-site_author = "manz"
+site_author = "ManZ"
 copyright = """
 Copyright &copy; 2026 a816 contributors
 """
@@ -31,9 +31,19 @@ nav = [
     { "Changelog" = "changelog.md" },
 ]
 
+[project.plugins.git-revision-date-localized]
+type = "date"
+enable_creation_date = true
+
+[project.plugins.llmstxt]
+markdown_description = "a816 is a 65c816 assembler and linker for SNES / Super Famicom ROM hacks, written in Python, with an SPC700 mode, a linter and formatter, and a language server."
+sections = { "Tutorials" = ["tutorials/*.md"], "Language" = ["directives.md", "modules.md", "placement.md", "freespace-pools.md", "stdlib.md", "spc700.md"], "Patches and CI" = ["bps.md", "ci.md"], "Tooling" = ["fluff.md", "lsp.md", "editor-setup.md", "python_usage.md", "errors.md"], "File formats" = ["object-file-format.md", "adbg-format.md"], "Changelog" = ["changelog.md"] }
+
 [project.theme]
+custom_dir = "overrides"
 language = "en"
 features = [
+    "content.action.copy",
     "content.code.annotate",
     "content.code.copy",
     "content.code.select",

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in nav.pages %}
+  <url>
+    <loc>{{ p.canonical_url }}</loc>
+    {%- if p.meta and p.meta.git_revision_date_localized_raw_iso_date %}
+    <lastmod>{{ p.meta.git_revision_date_localized_raw_iso_date }}</lastmod>
+    {%- endif %}
+  </url>
+{%- endfor %}
+</urlset>
