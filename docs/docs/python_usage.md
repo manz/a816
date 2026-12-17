@@ -1,3 +1,7 @@
+---
+description: "Using a816 from Python: build_with_imports, assembling source snippets to bytes, and reading a816.toml from scripts."
+---
+
 # Python usage
 
 `build_with_imports` is what `a816 build` runs: it compiles the entry

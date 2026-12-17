@@ -1,3 +1,7 @@
+---
+description: "The a816 standard library: .struct declarations for the SNES hardware registers, imported through the @std/ prefix."
+---
+
 # Standard library
 
 a816 ships a small standard library of `.struct` declarations for SNES

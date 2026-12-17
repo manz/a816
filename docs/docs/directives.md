@@ -1,3 +1,7 @@
+---
+description: "Reference for every a816 directive: syntax, what it emits and a short example, from *= and .alloc to macros, structs and text tables."
+---
+
 # Directives reference
 
 Quick reference for every assembler directive a816 understands. Each

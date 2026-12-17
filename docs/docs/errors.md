@@ -1,3 +1,7 @@
+---
+description: "Catalog of a816 error codes: what each assembler diagnostic means and how to fix it, also printed by a816 explain."
+---
+
 # Error codes
 
 Assembler diagnostics carry a stable error code so you can search docs

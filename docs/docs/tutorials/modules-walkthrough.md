@@ -1,3 +1,7 @@
+---
+description: "Split an a816 project into modules: a two-module SNES patch built end to end, with imports, scopes and incremental builds."
+---
+
 # Splitting a project into modules
 
 Once a patch grows past one screen, splitting it into modules pays off:

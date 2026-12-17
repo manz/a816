@@ -1,3 +1,7 @@
+---
+description: "Specification of the .adbg debug info file a816 writes on link: source locations, modules and symbols for every emitted byte."
+---
+
 # `.adbg` debug info format
 
 `.adbg` is a compact binary file that maps emitted bytes back to source
