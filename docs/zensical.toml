@@ -1,5 +1,6 @@
 [project]
 site_name = "a816"
+site_url = "https://a816.ringum.net/"
 site_description = "65c816 assembler for SNES / Super Famicom ROM hacking and patching."
 site_author = "manz"
 copyright = """
