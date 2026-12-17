@@ -1,0 +1,2 @@
+# Commits that touched every page without changing what it says (git-revision-date-localized skips them)
+aae363771acac69eab6af3ac7799974e7ce82c38

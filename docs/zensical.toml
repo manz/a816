@@ -34,6 +34,7 @@ nav = [
 [project.plugins.git-revision-date-localized]
 type = "date"
 enable_creation_date = true
+ignored_commits_file = "git-dates-ignore.txt"
 
 [project.plugins.llmstxt]
 markdown_description = "a816 is a 65c816 assembler and linker for SNES / Super Famicom ROM hacks, written in Python, with an SPC700 mode, a linter and formatter, and a language server."
